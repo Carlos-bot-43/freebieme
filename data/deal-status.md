@@ -1,7 +1,7 @@
 # FreebieMe Deal Status
 
-**Date:** 2026-12-26
-**Run at:** 2026-12-26T15:34:37.701Z
+**Date:** 2026-12-27
+**Run at:** 2026-12-27T15:56:35.983Z
 
 ---
 
@@ -32,13 +32,13 @@
 
 | Classification | Count | Meaning |
 |----------------|-------|---------|
-| ✅ Fully verified | 14 | Keywords found in static HTML |
+| ✅ Fully verified | 16 | Keywords found in static HTML |
 | ✅ Meta-verified | 5 | JS-rendered — meta/URL confirms program |
-| 🔒 Protected (403) | 12 | Bot-blocking — NOT broken |
+| 🔒 Protected (403) | 10 | Bot-blocking — NOT broken |
 | ⏱ Slow (timeout) | 2 | Timed out — NOT broken |
 | ❌ Broken (404) | 1 | URL needs updating — REAL problem |
 | ⚠️ Content warnings | 1 | Deal content may have changed |
-| **Duration** | 20.4s | Total verification time |
+| **Duration** | 20.6s | Total verification time |
 
 
 > ✅ No content warnings — all rewards pages look healthy
@@ -69,9 +69,9 @@
 | kfc | 🔒 (protected) | 403 | (bot-blocked) |
 | popeyes | ✅ (meta) | 200 | (JS-rendered) |
 | sonic | ✅ | 200 | happy_hour, signup_bonus, app_deal, rewards_program |
-| panda-express | 🔒 (protected) | 403 | (bot-blocked) |
+| panda-express | ✅ | 200 | birthday, signup_bonus, app_deal, rewards_program |
 | wingstop | ✅ (meta) | 200 | birthday, app_deal, rewards_program |
-| jersey-mikes | 🔒 (protected) | 403 | (bot-blocked) |
+| jersey-mikes | ✅ | 200 | birthday, signup_bonus, app_deal, rewards_program |
 | raising-canes | 🔒 (protected) | 403 | (bot-blocked) |
 | whataburger | ✅ (meta) | 200 | signup_bonus, app_deal |
 | jack-in-the-box | ✅ | 200 | signup_bonus, app_deal, rewards_program |
