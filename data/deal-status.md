@@ -1,7 +1,7 @@
 # FreebieMe Deal Status
 
-**Date:** 2026-12-29
-**Run at:** 2026-12-29T17:00:11.301Z
+**Date:** 2026-12-30
+**Run at:** 2026-12-30T16:52:40.821Z
 
 ---
 
@@ -38,7 +38,7 @@
 | ⏱ Slow (timeout) | 2 | Timed out — NOT broken |
 | ❌ Broken (404) | 1 | URL needs updating — REAL problem |
 | ⚠️ Content warnings | 1 | Deal content may have changed |
-| **Duration** | 20.6s | Total verification time |
+| **Duration** | 20.5s | Total verification time |
 
 
 > ✅ No content warnings — all rewards pages look healthy
